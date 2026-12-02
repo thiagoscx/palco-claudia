@@ -20,7 +20,7 @@ const ESPETACULO = {
       { id: "5-2", dur: 207, num: "5.1", titulo: "Oração ao Tempo", artista: "Caetano Veloso" },
       { id: "5-mundo-adventure", dur: 428.304, num: "5.2", titulo: "Um Mundo Ideal + Adventure of a Lifetime", artista: "Melim (Aladdin) + Coldplay", nota: "pausa normal de 3 s entre as duas" } ] },
     { n: 6, tema: "Gratidão", cor: "#4EA8DE", faixas: [
-      { id: "6-2", dur: 110, num: "6.1", titulo: "Flores de Gratidão", artista: "Universo da Música Infantil" } ] },
+      { id: "6-flores-10x", dur: 1103.18, num: "6.1", titulo: "Flores de Gratidão", artista: "Universo da Música Infantil", nota: "10 vezes seguidas, sem pausa" } ] },
   ],
 };
 const TODAS = ESPETACULO.coreografias.flatMap(c => c.faixas.map(f => ({ ...f, coreo: c })));
