@@ -20,12 +20,7 @@ const ESPETACULO = {
       { id: "5-2", dur: 207, num: "5.1", titulo: "Oração ao Tempo", artista: "Caetano Veloso" },
       { id: "5-mundo-adventure", dur: 428.304, num: "5.2", titulo: "Um Mundo Ideal + Adventure of a Lifetime", artista: "Melim (Aladdin) + Coldplay", nota: "pausa normal de 3 s entre as duas" } ] },
     { n: 6, tema: "Gratidão", cor: "#4EA8DE", faixas: [
-      { id: "6-1", v: 2, dur: 264, corte: [0, 36.3], num: "6.1", titulo: "Adventure of a Lifetime", artista: "Coldplay", nota: "só o começo, como efeito" },
-      { id: "6-2", dur: 110, num: "6.2", titulo: "Flores de Gratidão", artista: "Universo da Música Infantil" },
-      { id: "6-3", dur: 230, num: "6.3", titulo: "Sementes do Amanhã", artista: "Gonzaguinha" },
-      { id: "6-4", dur: 166, num: "6.4", titulo: "Depende de Nós", artista: "Ivan Lins" },
-      { id: "6-5", dur: 251, num: "6.5", titulo: "É Preciso Saber Viver", artista: "Titãs" },
-      { id: "5-3", dur: 145, num: "6.6", titulo: "Fábrica de Saudades", artista: "Carrossel" } ] },
+      { id: "6-2", dur: 110, num: "6.1", titulo: "Flores de Gratidão", artista: "Universo da Música Infantil" } ] },
   ],
 };
 const TODAS = ESPETACULO.coreografias.flatMap(c => c.faixas.map(f => ({ ...f, coreo: c })));
